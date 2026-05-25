@@ -439,7 +439,7 @@ We appreciate all contributions, big or small. Thanks for helping improve CodeAt
 This project is licensed under the **MIT License**. This means you are free to use, modify, and distribute this software as you wish, as long as you include the copyright notice. See the [LICENSE](LICENSE) file for full details.
 
 ```
-MIT License (c) 2025 Viveak Vagalaboina
+MIT License (c) 2025 Yashwanth Myakala and Viveak Vagalaboina
 
 Permission is hereby granted, free of charge, to any person obtaining a copy...
 ```
@@ -448,7 +448,7 @@ In summary, you can use this project for personal or commercial purposes. If you
 
 ## Author 🙍
 
-**Viveak Vagalaboina** – creator and maintainer of CodeAtlas. You can find him on GitHub as [@viveak910](https://github.com/viveak910). This project was initially created as part of an academic endeavor and has been open-sourced for anyone interested in competitive programming analytics. Feel free to reach out or raise an issue if you have questions about the project.
+**Yashwanth Myakala** and **Viveak Vagalaboina** – creators and maintainers of CodeAtlas. You can find them on GitHub as [@yashwanthmyakala](https://github.com/yashwanthmyakala) and [@viveak910](https://github.com/viveak910). This project was initially created as part of an academic endeavor and has been open-sourced for anyone interested in competitive programming analytics. Feel free to reach out or raise an issue if you have questions about the project.
 
 ---
 
